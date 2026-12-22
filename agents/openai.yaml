@@ -1,0 +1,4 @@
+interface:
+  display_name: "我的通用论文规范"
+  short_description: "跨学科论文语言精炼、段落组织、术语符号统一与正文排版规范"
+  default_prompt: "请使用 $my-paper-manuscript-standard，按本次指定范围润色并检查论文，保留研究事实与证据，优先遵循目标期刊和指定模板。"
